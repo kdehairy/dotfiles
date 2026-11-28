@@ -1,6 +1,16 @@
 * {
-    /* `otf-font-awesome` is required to be installed for icons */
-    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    /* Icons come from `otf-font-awesome` (waybar's own optdepends entry).
+       Font Awesome registers the families "Font Awesome 7 Free" and
+       "Font Awesome 7 Brands" — and those faces also cover plain ASCII: digits,
+       letters and even the degree sign. Listed first they therefore win for every
+       label in the bar, and their icon-metric glyphs (almost no sidebearing) run
+       into each other, which is what made "US" and the clock look overlapped.
+       Text family first, icon families last: Pango resolves per glyph, so the
+       U+F000-range icons still land on Font Awesome while letters and digits stay
+       in Roboto. Listing Font Awesome explicitly also pins the icon source instead
+       of leaving it to fontconfig, which would pick one of the ~600 Nerd Fonts in
+       ~/.local/share/fonts for those codepoints. */
+    font-family: Roboto, "Font Awesome 7 Free", "Font Awesome 7 Brands", sans-serif;
     font-size: 13px;
 }
 
