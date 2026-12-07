@@ -173,6 +173,10 @@
           "Authorization": "Bearer {env:GITHUB_PAT}"
         }
       },
+			"taskwarrior": {
+        "type": "local",
+        "command": ["taskwarrior-mcp"]
+      },
 			"aws-mcp": {
 				"type": "local",
 				"command": [
