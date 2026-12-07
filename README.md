@@ -84,4 +84,5 @@ includes `~/.gitconfig.d/local.config` for identity and other box-specific git s
 | `gnupg`    | GPG agent config                                                  |
 | `ssh`      | SSH client config                                                 |
 | `opencode` | `opencode` CLI config: local llama.cpp provider and MCP servers    |
+| `openbao`  | `bao` CLI pointed at the homelab OpenBao, and `bao-sync-user`, which copies `kv/user/<you>/*` to `~/.secrets/<secret>.<key>`, one value per file (needs `zsh`, `bao`, `jq`) |
 | `os`       | No files; OS-detection variables (`isArch`) consumed by other packages |

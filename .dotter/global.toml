@@ -2,6 +2,9 @@
 "opencode/opencode.json" = "~/.config/opencode/opencode.json"
 "opencode/helpers/reset-prj-opencode.zsh" = { target = "~/.zshrc.d/reset-prj-opencode.zsh", type = "symbolic", if = "dotter.packages.zsh" }
 
+[openbao.files]
+"openbao/openbao.zsh" = { target = "~/.zshrc.d/openbao.zsh", type = "symbolic", if = "dotter.packages.zsh" }
+
 [ssh.files]
 "ssh/config" = "~/.ssh/config"
 "ssh/gpg_config" = "~/.ssh/gpg_config"
