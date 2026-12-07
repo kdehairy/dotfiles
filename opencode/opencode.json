@@ -162,7 +162,7 @@
         "type": "remote",
         "url": "http://grafana-mcp.cloud.home/mcp",
         "headers": {
-          "Authorization": "Bearer {env:GRAFANA_MCP_SERVER_TOKEN}"
+          "Authorization": "Bearer {file:~/.secrets/grafana-mcp.server_token}"
         }
       },
       "github": {
@@ -170,7 +170,7 @@
         "url": "https://api.githubcopilot.com/mcp/",
         "oauth": false,
         "headers": {
-          "Authorization": "Bearer {env:GITHUB_PAT}"
+          "Authorization": "Bearer {file:~/.secrets/github-pat.key}"
         }
       },
 			"taskwarrior": {
