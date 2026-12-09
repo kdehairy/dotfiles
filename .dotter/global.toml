@@ -2,6 +2,14 @@
 "opencode/opencode.json" = "~/.config/opencode/opencode.json"
 "opencode/helpers/reset-prj-opencode.zsh" = { target = "~/.zshrc.d/reset-prj-opencode.zsh", type = "symbolic", if = "dotter.packages.zsh" }
 
+[herdr-app.files]
+"herdr-app/settings.json" = "~/.config/herdr-app/settings.json"
+"herdr-app/themes/tokyonight.json" = "~/.config/herdr-app/themes/tokyonight.json"
+# hc skill; Claude Code and opencode both load skills from ~/.claude/skills
+"herdr-app/skills/herdr-core/SKILL.md" = "~/.claude/skills/herdr-core/SKILL.md"
+# hc agent templates: `hc run <name> "<task>"`; hc types the task in once the agent is ready
+"herdr-app/templates/" = "~/.config/herdr-core/templates/"
+
 [openbao.files]
 "openbao/openbao.zsh" = { target = "~/.zshrc.d/openbao.zsh", type = "symbolic", if = "dotter.packages.zsh" }
 

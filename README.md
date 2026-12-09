@@ -84,5 +84,6 @@ includes `~/.gitconfig.d/local.config` for identity and other box-specific git s
 | `gnupg`    | GPG agent config                                                  |
 | `ssh`      | SSH client config                                                 |
 | `opencode` | `opencode` CLI config: local llama.cpp provider and MCP servers    |
+| `herdr-app` | Herdr desktop app settings (foot's font) and a `tokyonight` theme hand-converted from `foot/theme/tokyonight` (no link: re-convert when foot's theme changes), plus the `herdr-core` (`hc`) agent skill in `~/.claude/skills`, read by Claude Code and opencode, and `hc` worker templates (`hc run opencode "<task>"`, `hc run claude "<task>"`). The app writes `settings.json` itself, so Settings changes land in the repo |
 | `openbao`  | `bao` CLI pointed at the homelab OpenBao, and `bao-sync-user`, which copies `kv/user/<you>/*` to `~/.secrets/<secret>.<key>`, one value per file (needs `zsh`, `bao`, `jq`) |
 | `os`       | No files; OS-detection variables (`isArch`) consumed by other packages |
